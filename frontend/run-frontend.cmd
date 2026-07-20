@@ -1,0 +1,6 @@
+@echo off
+cd /d "%~dp0"
+echo Installing dependencies...
+node "%ProgramFiles%\nodejs\node_modules\npm\bin\npm-cli.js" install
+echo Starting dev server...
+node "%ProgramFiles%\nodejs\node_modules\npm\bin\npm-cli.js" run dev

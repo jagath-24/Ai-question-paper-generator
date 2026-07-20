@@ -1,0 +1,31 @@
+# ===== Backend =====
+backend/target/
+backend/*.log
+backend/.mvn/wrapper/maven-wrapper.jar
+
+# ===== Frontend =====
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+
+# ===== Secrets — NEVER commit these =====
+backend/src/main/resources/application.properties
+
+# Keep the template
+!backend/src/main/resources/application.properties.template
+
+# ===== IDE =====
+.idea/
+*.iml
+*.iws
+.vscode/settings.json
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
